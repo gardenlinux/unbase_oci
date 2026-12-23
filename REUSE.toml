@@ -1,5 +1,5 @@
 version = 1
-SPDX-PackageName = "gardenlinux-sci"
+SPDX-PackageName = "Garden Linux unbase-oci"
 SPDX-PackageSupplier = "Gardenlinux authors <gardenlinux-admin@lists.neonephos.org>"
 SPDX-PackageDownloadLocation = "https://github.com/gardenlinux/gardenlinux-sci"
 
